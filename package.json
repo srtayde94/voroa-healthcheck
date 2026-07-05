@@ -1,0 +1,12 @@
+{
+  "name": "voroa-healthcheck",
+  "version": "1.0.0",
+  "description": "Tiny guaranteed-healthy Express app for testing Voroa deploys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
